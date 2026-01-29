@@ -1,0 +1,19 @@
+# env / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Docker
+pgdata/
+
+# Power BI autosaves / temp
+*pbix.temp
